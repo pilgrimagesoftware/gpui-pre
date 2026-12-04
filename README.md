@@ -9,7 +9,7 @@ first commit on `main` imports both crates' published sources unchanged.
 Branches carry small patches on top of that import, each meant to go
 upstream:
 
-- `knot/menu-alternates-0.3.7`: native alternate menu items
+- `knot/menu-alternates-0.3.15`: native alternate menu items
   (`MenuItem::alternate`, `NSMenuItem.alternate` on macOS).
 
 Used by [Knot](https://github.com/pilgrimagesoftware/Knot-App) through
