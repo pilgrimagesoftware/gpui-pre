@@ -1,15 +1,16 @@
-# gpui-pre (pilgrimagesoftware fork)
+# gpui (pilgrimagesoftware fork)
 
-The published [`gpui-pre`](https://crates.io/crates/gpui-pre) and
-[`gpui-pre-macos`](https://crates.io/crates/gpui-pre-macos) 0.3.7 crates,
-which are a crates.io snapshot of Zed's GPUI (`zed-industries/zed` at
-`f126950`). There is no upstream repository for the snapshot itself, so the
-first commit on `main` imports both crates' published sources unchanged.
+The published [`gpui`](https://crates.io/crates/gpui) and
+[`gpui_platform_macos`](https://crates.io/crates/gpui_platform_macos) 0.3.0
+crates (`zed-industries/gpui` at `531fd5d`). The first commit after `main`
+imports both crates' published sources unchanged. Branches for gpui-kit
+0.12 and older carry the `gpui-pre` snapshots instead, which this repository
+is named after.
 
 Branches carry small patches on top of that import, each meant to go
 upstream:
 
-- `knot/menu-alternates-0.3.7`: native alternate menu items
+- `knot/menu-alternates-gpui-0.3.0`: native alternate menu items
   (`MenuItem::alternate`, `NSMenuItem.alternate` on macOS).
 
 Used by [Knot](https://github.com/pilgrimagesoftware/Knot-App) through
